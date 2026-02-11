@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 function Navbar() {
     return (
         <div id="nav">
-            <h2>VamsiSolutions</h2>
+            <h2>Namitha</h2>
             <div id="nav_links">
 
                 
